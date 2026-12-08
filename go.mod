@@ -30,4 +30,4 @@ module github.com/nabeken/cloudwatchdoggo
 
 go 1.26
 
-toolchain go1.27.4
+toolchain go1.27.5
