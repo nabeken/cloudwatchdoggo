@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.0.8](https://github.com/nabeken/cloudwatchdoggo/compare/v0.0.7...v0.0.8) (2026-12-25)
+
+
+### Bug Fixes
+
+* **deps:** update aws-sdk-go-v2 monorepo ([#386](https://github.com/nabeken/cloudwatchdoggo/issues/386)) ([6622dc6](https://github.com/nabeken/cloudwatchdoggo/commit/6622dc65968b38fcea8dc28bb9179a8a1f7daac6))
+* **deps:** update aws-sdk-go-v2 monorepo ([#388](https://github.com/nabeken/cloudwatchdoggo/issues/388)) ([0cadc62](https://github.com/nabeken/cloudwatchdoggo/commit/0cadc62269c16169b4bcba6c9ccab980c17aebe7))
+* **deps:** update aws-sdk-go-v2 monorepo ([#389](https://github.com/nabeken/cloudwatchdoggo/issues/389)) ([bed700f](https://github.com/nabeken/cloudwatchdoggo/commit/bed700f8541829e8dd5489268f7e1a76372881bd))
+* **deps:** update aws-sdk-go-v2 monorepo ([#393](https://github.com/nabeken/cloudwatchdoggo/issues/393)) ([f427db8](https://github.com/nabeken/cloudwatchdoggo/commit/f427db8bb416598a5e20b23593c28305899191b8))
+* **deps:** update aws-sdk-go-v2 monorepo ([#395](https://github.com/nabeken/cloudwatchdoggo/issues/395)) ([960a18e](https://github.com/nabeken/cloudwatchdoggo/commit/960a18e47eb359f867f1374597d8a6da2086104c))
+* **deps:** update aws-sdk-go-v2 monorepo ([#397](https://github.com/nabeken/cloudwatchdoggo/issues/397)) ([99d25ce](https://github.com/nabeken/cloudwatchdoggo/commit/99d25ce76a4fc8aa9c22fd37b6659a250e281347))
+
 ## [0.0.7](https://github.com/nabeken/cloudwatchdoggo/compare/v0.0.6...v0.0.7) (2026-11-20)
 
 
